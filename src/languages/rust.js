@@ -181,7 +181,7 @@ export default function(hljs) {
     contains: [
       {
         scope: "char.escape",
-        match: /\\('|"|\\|\w|x\w{2}|u\w{4}|U\w{8})/
+        match: /\\(?:x[0-9a-fA-F]{2}|u\{(?:[0-9a-fA-F]_*){1,6}\}|['"\\\w])/
       }
     ]
   };
